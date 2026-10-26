@@ -2,18 +2,18 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 October 2025 - To: 18 October 2026
+From: 25 October 2025 - To: 25 October 2026
 
-Total Time: 252 hrs 46 mins
+Total Time: 262 hrs 25 mins
 
-JavaScript    27 hrs 46 mins        >>>----------------------   10.33 %
-TypeScript    24 hrs 8 mins         >>-----------------------   08.98 %
-SCSS          22 hrs 44 mins        >>-----------------------   08.45 %
-Other         16 hrs 14 mins        >>-----------------------   06.04 %
-Astro         11 hrs 15 mins        >------------------------   04.19 %
-CSS           11 hrs 4 mins         >------------------------   04.12 %
-HTML          4 hrs 30 mins         -------------------------   01.67 %
-Python        46 mins               -------------------------   00.29 %
+JavaScript    27 hrs 46 mins        >>-----------------------   09.95 %
+TypeScript    23 hrs 18 mins        >>-----------------------   08.35 %
+SCSS          20 hrs 48 mins        >>-----------------------   07.46 %
+Other         16 hrs 38 mins        >------------------------   05.96 %
+Astro         11 hrs 15 mins        >------------------------   04.04 %
+CSS           11 hrs 4 mins         >------------------------   03.97 %
+HTML          4 hrs 33 mins         -------------------------   01.63 %
+Python        46 mins               -------------------------   00.28 %
 Bash          30 mins               -------------------------   00.19 %
 ```
 
