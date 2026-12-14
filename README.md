@@ -2,14 +2,14 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2025 - To: 06 December 2026
+From: 13 December 2025 - To: 13 December 2026
 
-Total Time: 263 hrs 21 mins
+Total Time: 263 hrs 5 mins
 
-JavaScript    27 hrs 46 mins        >>-----------------------   09.72 %
-Other         22 hrs 30 mins        >>-----------------------   07.87 %
-TypeScript    20 hrs 1 min          >>-----------------------   07.00 %
-SCSS          15 hrs 35 mins        >------------------------   05.45 %
+JavaScript    27 hrs 46 mins        >>-----------------------   09.73 %
+Other         22 hrs 30 mins        >>-----------------------   07.88 %
+TypeScript    19 hrs 53 mins        >>-----------------------   06.96 %
+SCSS          15 hrs 27 mins        >------------------------   05.41 %
 Astro         11 hrs 15 mins        >------------------------   03.94 %
 CSS           10 hrs 59 mins        >------------------------   03.85 %
 HTML          6 hrs 44 mins         >------------------------   02.36 %
